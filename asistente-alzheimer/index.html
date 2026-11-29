@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asistente para el cuidado de personas con alzhéimer · jasodev</title>
+<meta name="description" content="Recordatorios de medicación que suenan como un despertador, panel para la familia y avisos si sale de casa. Hecho para cuidar de un familiar con alzhéimer; lo monto de forma desinteresada a quien lo necesite.">
+<link rel="canonical" href="https://www.jasodev.es/asistente-alzheimer/">
+<link rel="icon" href="/img/icono.png">
+<meta property="og:title" content="Asistente para el cuidado de personas con alzhéimer">
+<meta property="og:description" content="Recordatorios que suenan como un despertador, panel para la familia y avisos si sale de casa. Lo monto de forma desinteresada a quien lo necesite.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.jasodev.es/asistente-alzheimer/">
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+<header class="cabecera">
+  <div class="contenedor fila">
+    <a class="marca" href="/"><img src="/img/icono.png" width="32" height="32" alt=""> jasodev</a>
+    <nav><a href="/#proyectos">Proyectos</a><a href="/#que-hago">Qué hago</a><a href="#contacto">Contacto</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="portada portada-solidaria">
+  <div class="contenedor dos-col">
+    <div>
+      <p class="etiqueta etiqueta-verde">Proyecto solidario</p>
+      <h1>Asistente para el cuidado de personas con alzhéimer</h1>
+      <p class="entradilla">Lo hice para cuidar de un familiar con principio de alzhéimer. Lleva meses funcionando cada día. Si estás en la misma situación, te ayudo a ponerlo en marcha <strong>de forma desinteresada</strong>.</p>
+      <a class="boton boton-verde" href="#contacto">Quiero usarlo</a>
+    </div>
+    <div class="movil-alarma" aria-label="Ejemplo de la pantalla de aviso en el móvil">
+      <div class="pantalla">
+        <div class="alarma-hora">09:00</div>
+        <div class="alarma-titulo">Pastilla de la mañana</div>
+        <div class="alarma-mensaje">Con el desayuno</div>
+        <div class="alarma-boton">YA LA HE<br>TOMADO</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="contenedor estrecho">
+    <h2>Por qué existe</h2>
+    <p>Cuando a alguien de tu familia le diagnostican alzhéimer, enseguida aparecen dos miedos: que <strong>se olvide de las pastillas</strong> sin que nadie se entere, y que <strong>salga de casa y se pierda</strong>.</p>
+    <p>Las aplicaciones de recordatorios que hay no estaban pensadas para eso: una notificación más que se puede quitar sin leer, y ningún aviso a la familia si la toma no se hace. Así que lo construí para nosotros, pensado para alguien a quien le cuesta usar el móvil y para una familia que se reparte los cuidados.</p>
+  </div>
+</section>
+
+<section class="seccion seccion-alterna">
+  <div class="contenedor">
+    <h2>Qué hace</h2>
+    <div class="rejilla">
+      <div class="tarjeta"><h3>⏰ Avisos como un despertador</h3><p>A la hora de cada toma o comida, el móvil suena a pantalla completa aunque esté en silencio o bloqueado, con un único botón grande para confirmar. Si nadie confirma, la familia recibe un aviso.</p></div>
+      <div class="tarjeta"><h3>📋 Panel para la familia</h3><p>Desde el ordenador o el móvil: los horarios de los avisos (también pautas como «cada 3 días»), las citas médicas, la medicación con su stock y dónde está el móvil.</p></div>
+      <div class="tarjeta"><h3>📍 Avisos si sale de casa</h3><p>Cuando se aleja de sus sitios de siempre llega un mensaje al grupo de la familia con su posición, y otro cuando vuelve. También avisa si el móvil se queda sin señal o sin batería.</p></div>
+      <div class="tarjeta"><h3>💬 Un asistente en el grupo</h3><p>En el grupo de Telegram de la familia se le puede preguntar qué le toca mañana, qué citas hay o cuánto queda de una medicación. Solo consulta: nunca cambia nada.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="contenedor dos-col dos-col-arriba">
+    <div>
+      <h2>Hecho para fallar lo menos posible</h2>
+      <ul class="lista-puntos">
+        <li><strong>La alarma no depende de internet.</strong> El móvil guarda los horarios y suena aunque se caiga la conexión o el servidor.</li>
+        <li><strong>El servidor no se fía del móvil.</strong> Cada pocos minutos comprueba que cada aviso se haya confirmado y, si no, avisa a la familia. Así cubre también el móvil apagado o sin cobertura.</li>
+        <li><strong>La IA no decide nada importante.</strong> El asistente del grupo solo lee y redacta; las alarmas y los avisos los deciden reglas fijas, siempre igual.</li>
+        <li><strong>Probado en el día a día.</strong> En uso diario desde agosto de 2026, en un móvil Android sencillo.</li>
+      </ul>
+    </div>
+    <div class="chat" aria-label="Ejemplo de conversación con el asistente en el grupo de la familia">
+      <p class="chat-titulo">Grupo de la familia · ejemplo</p>
+      <div class="msj msj-yo">/bot ¿qué le toca mañana?</div>
+      <div class="msj msj-bot">Mañana, jueves:<br>· 09:00 pastilla de la mañana<br>· 14:00 comida<br>· 21:00 pastilla de la noche<br>Y a las 11:30 tiene cita en el centro de salud.</div>
+      <div class="msj msj-bot msj-aviso">📍 Ha salido de sus sitios de siempre. Última posición hace 6 min (precisión 20 m).</div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="seccion seccion-alterna">
+  <div class="contenedor estrecho">
+    <h2>¿Te puede servir?</h2>
+    <p>Si cuidas de alguien con alzhéimer o deterioro cognitivo y crees que esto os ayudaría, escríbeme. Lo adapto a vuestros horarios y a vuestra forma de organizaros y os ayudo a ponerlo en marcha. <strong>Mi trabajo es gratuito.</strong></p>
+    <p class="nota">Lo único que corre de vuestra cuenta es el servidor donde se aloja (un servidor pequeño, de unos pocos euros al mes) y, si queréis el asistente del grupo, el uso de la IA, que es muy poco. Necesitáis un móvil Android para la persona cuidada.</p>
+    <a class="boton boton-verde" href="mailto:hola@jasodev.es?subject=Asistente%20para%20alzh%C3%A9imer">hola@jasodev.es</a>
+    <div class="aviso-honesto">
+      <p><strong>Para tenerlo claro:</strong> es una ayuda para la familia, no sustituye a la supervisión de una persona ni es un dispositivo médico. Saber dónde está el móvil de alguien es una decisión delicada: debe hablarse en la familia y respetar, en lo posible, la opinión de la persona.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">© 2026 <a href="/">jasodev</a> · <a href="mailto:hola@jasodev.es">hola@jasodev.es</a></div>
+</footer>
+</body>
+</html>
