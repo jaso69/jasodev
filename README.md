@@ -6,7 +6,8 @@ Web estática sin dependencias ni JavaScript: `index.html`, `estilo.css`, `img/`
 Cabeceras de seguridad en `vercel.json`; `sitemap.xml` con las dos páginas.
 
 ## Contenido (2026-11-29)
-- **Proyectos**: OBD2Desk (enlaza a obd2desk.com, sin copiar su contenido), proyecto solidario
+- **Proyectos**: OBD2Desk (enlaza a obd2desk.com, sin copiar su contenido), WallUI (control de
+  videowall, enlaza a wallui.es; capturas sacadas de su web), proyecto solidario
   «Asistente para el cuidado de personas con alzhéimer» (página propia) y webs para clientes
   (JMF Ortiz, Imelec, RPG-Docu).
 - **Qué hago** y **contacto** (hola@jasodev.es).
